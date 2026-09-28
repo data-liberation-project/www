@@ -20,4 +20,4 @@ In 2018, the OIG [surveyed state requirements for reporting adverse events](http
 
 To get started with the data, please consult the [Data Liberation Project's introductory documentation](https://docs.google.com/document/d/1o-mRdkkQlZUn915QKba7lYDDi2oEiYNR9alg6lWTaKw/edit?tab=t.0) and dive into [the GitHub repository](https://github.com/data-liberation-project/adverse-events-states). 
 
-As of September 2026, the Data Liberation Project has received four state datasets and [filed requests to 30 states](https://www.data-liberation-project.org/requests/states-adverse-events). We'd like help requesting more data or appealing requests. You can get plugged in by joining MuckRock's [#public-data-liberation-project Slack channel](https://www.muckrock.com/slack/).
+As of September 2026, the Data Liberation Project has received four state datasets in the form we requested and [filed requests to 30 states](https://www.data-liberation-project.org/requests/states-adverse-events). We'd like help requesting more data or appealing requests. You can get plugged in by joining MuckRock's [#public-data-liberation-project Slack channel](https://www.muckrock.com/slack/).
