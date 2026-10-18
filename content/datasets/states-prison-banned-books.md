@@ -4,6 +4,7 @@ date: 2026-10-18T12:15:31-04:00
 last_updated: 2026-10-18T12:15:31-04:00
 update_freq: FOIA-dependent
 related_request: "https://www.muckrock.com/foi/mylist/?q=&status=&tags=127887&has_embargo=&has_crowdfund=&minimum_pages=&date_range_min=&date_range_max=&file_types=&search_title="
+data_through: Ongoing
 entrypoint:
   title: GitHub repository
   href: "https://github.com/data-liberation-project/banned-books"
