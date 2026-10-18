@@ -2,7 +2,7 @@
 title: Health Care Adverse Events
 agency: State health departments 
 date: 2026-04-03T11:15:45-04:00
-status: Four state datasets liberated
+status: Four state data sets liberated
 status_link: "https://www.muckrock.com/foi/list/?q=AER&status=&projects=1250&has_embargo=&has_crowdfund=&minimum_pages=&date_range_min=&date_range_max=&file_types=&search_title="
 last_updated: 2026-09-15
 summary: We requested adverse events data reported by hopsitals or other health care facilities to their state health departments. 

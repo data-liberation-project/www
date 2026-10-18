@@ -1,5 +1,5 @@
 ---
-title: Health Care Adverse Events
+title: Adverse Events in Local Healthcare Facilities
 date: 2026-09-15T11:58:26-04:00
 last_updated: 2026-09-15T11:58:26-04:00
 data_through: 2024
