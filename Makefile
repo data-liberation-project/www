@@ -1,14 +1,13 @@
-.PHONY: build serve publish
+.PHONY: install build serve serve-future
+
+install:
+	npm install
 
 build:
-	rm -r public
-	hugo
+	npm run build
 
 serve:
-	hugo serve
+	npm run dev
 
 serve-future:
-	hugo serve --buildFuture
-
-deploy:
-	hugo deploy prod
+	npm run dev:future

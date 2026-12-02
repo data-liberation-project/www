@@ -4,16 +4,39 @@ This repository contains the content and publishing commands powering [data-libe
 
 ## Content
 
-The repository uses the [Hugo](https://gohugo.io/) website builder, and the content follows Hugo's structure and conventions.
+The site is built with [SvelteKit](https://svelte.dev/docs/kit) and exported as static HTML, which is deployed to GitHub Pages.
 
-- [`config.toml`](config.toml): Hugo's top-level configuration file, including some website metadata and deployment details.
 - [`content/`](content/): Markdown files each representing a page on the website. Each subdirectory also contains an `_index.md` file, which specifies the Markdown content for the subdirectory root page.
-    - [`content/singleton/`](content/singleton/): One-off pages, such as `/about`, `/contact`, and `/newsletter`, in addition to the 404 page.
+    - [`content/singleton/`](content/singleton/): One-off pages, such as `/about`, `/contact`, and `/newsletter`. [`404.md`](content/singleton/404.md) is the "page not found" page.
     - [`content/requests/`](content/requests/): One file per request we've filed.
     - [`content/datasets/`](content/datasets/): One file per dataset we've released.
     - [`content/documents/`](content/documents/): One file per non-data document set we've released.
-- [`layouts/`](layouts/): HTML/XML files describing the layout and logic of each set of pages, largely corresponding to the `content/` structure above. Beyond that: [`layouts/shortcodes/`](layouts/shortcodes/) defines a couple of [custom Hugo shortcodes](https://gohugo.io/content-management/shortcodes/), [`layouts/partials/`](layouts/partials/) defines reusable components (such as the HTML header and footer, as well as the "chip" motif that appears in several parts of the site), and [`layouts/index.html`](layouts/index.html) defines the homepage layout.
-- [`assets/css/index.css`](assets/css/index.css): The main CSS for the website.
+- [`archetypes/`](archetypes/): Templates for new content files (see [Adding a page](#adding-a-page)).
+- [`static/`](static/): Files copied to the site as-is, such as images, fonts, and the favicon.
+- [`src/routes/`](src/routes/): One folder per kind of page. For example, [`src/routes/[section=section]/[slug]/`](src/routes/%5Bsection%3Dsection%5D/%5Bslug%5D/) renders each request, dataset, and document page, and its `rss.xml/` subfolder renders that page's RSS feed.
+- [`src/lib/components/`](src/lib/components/): Reusable pieces of the layout, such as the footer, the "chip" motif that appears in several parts of the site, and the body of each request, dataset, and document page.
+- [`src/lib/server/`](src/lib/server/): Code that reads the files in `content/` and renders their Markdown.
+- [`src/lib/site.ts`](src/lib/site.ts): Site-wide settings, such as the title, description, and production URL.
+- [`src/app.css`](src/app.css): The main CSS for the website.
+
+### Writing content
+
+Pages are written in Markdown, with YAML front matter at the top. A few things to know:
+
+- Link to other pages on the site with root-relative links, e.g. `[get in touch](/contact/)`.
+- Raw HTML is allowed in Markdown, which is how the newsletter signup form is embedded.
+- Hugo shortcodes such as `{{< ref ... >}}` are no longer supported; the build will stop with an error that names the file if it finds one.
+- Like before, pages with `draft: true` or a `date` in the future are not published.
+
+### Adding a page
+
+To start a new request, dataset, or document page from its template in `archetypes/`, run:
+
+```
+npm run new -- requests some-agency-database
+```
+
+This creates `content/requests/some-agency-database.md`, which will be published at `/requests/some-agency-database/`. New pages start out with `draft: true`; remove that line when the page is ready to publish.
 
 ### Updating Requests
 
@@ -47,14 +70,30 @@ The process for updating dataset / document release pages is similar to that for
 
 ## Building The Site
 
-### Install Hugo
+### Install Node.js
 
-This project depends on [Hugo v0.128.0](https://github.com/gohugoio/hugo/releases/tag/v0.128.0). The project may not work with newer versions.
+This project requires [Node.js](https://nodejs.org/) 22.17 or newer (see [`.nvmrc`](.nvmrc)). Then install the dependencies:
 
-To install an older version of Hugo, download the build suitable for your system, unpack it, and execute the `hugo` binary.
+```
+npm install
+```
 
-### Makefile
+### Commands
 
-To build the site, run `make build`; this will run `hugo build` and place the rendered files in the [`public/`](public/) directory.
+| Command | Make equivalent | What it does |
+| --- | --- | --- |
+| `npm run dev` | `make serve` | Serve the site locally at http://localhost:5173, updating as you edit |
+| `npm run dev:future` | `make serve-future` | Same, but also shows future-dated pages |
+| `npm run build` | `make build` | Build the static site into `build/` |
+| `npm run preview` | | Serve the contents of `build/` locally |
+| `npm run check` | | Check the code for type errors |
 
-To serve the site locally, run `make serve` or `make serve-future` (the latter of which will also show future-dated pages).
+To include drafts, set `BUILD_DRAFTS=true`, e.g. `BUILD_DRAFTS=true npm run dev`.
+
+While building, SvelteKit follows every internal link on the site. Links to pages that don't exist are listed as warnings in the build output (look for `prerender_http_error`), but they don't stop the build.
+
+### Deployment
+
+Every push to `main` builds the site and deploys it to GitHub Pages, using the workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
+
+The site is served from the root of www.data-liberation-project.org. If GitHub Pages serves a copy of this repository from a subpath instead (e.g. a fork at `https://<owner>.github.io/<repo>/`), the workflow sets `BASE_PATH` so that links and assets still work.

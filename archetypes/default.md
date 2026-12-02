@@ -1,6 +1,6 @@
 ---
-title: "{{ replace .Name "-" " " | title }}"
-date: {{ .Date }}
+title: "{{ title }}"
+date: {{ now }}
 draft: true
 ---
 

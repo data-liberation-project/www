@@ -1,0 +1,32 @@
+{
+	"name": "dlp-www",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"imports": {
+		"#lib/*": "./src/lib/*"
+	},
+	"scripts": {
+		"dev": "vite dev",
+		"dev:future": "BUILD_FUTURE=true vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"new": "node scripts/new-content.js",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.4.1",
+		"@sveltejs/vite-plugin-svelte": "^7.3.2",
+		"@types/node": "^22.20.7",
+		"markdown-it": "^15.0.3",
+		"markdown-it-footnote": "^4.0.0",
+		"svelte": "^5.59.2",
+		"svelte-check": "^4.7.8",
+		"typescript": "^6.0.3",
+		"vite": "^8.3.8",
+		"yaml": "^2.9.1"
+	}
+}

@@ -1,5 +1,13 @@
 .DS_Store
-.hugo_build.lock
 venv
 .vercel
 scratch/
+
+# SvelteKit
+node_modules
+/.svelte-kit
+/build
+vite.config.ts.timestamp-*
+.env
+.env.*
+!.env.example

@@ -32,7 +32,7 @@ The Data Liberation Project launched in September 2022.
 
 ## Where
 
-The Data Liberation Project is based on the internet, but with a focus on the United States. If you'd like to bring the project's model to other countries or to a specific US state, [get in touch]({{< ref "/contact" >}}).
+The Data Liberation Project is based on the internet, but with a focus on the United States. If you'd like to bring the project's model to other countries or to a specific US state, [get in touch](/contact/).
 
 ## Who
 
@@ -50,7 +50,7 @@ The Data Liberation Project is based on the internet, but with a focus on the Un
 
 The Data Liberation Project is grateful for the contributions of the following volunteers and FOIA-collaborators (in alphabetical order): Sayli Benadikar, Coline Bodenreider, Arianna Brisco, Kevin Bryson, Gustav Cappaert, Kat Chua, Marc DaCosta, Marco Dalla Stella, Adrienne Damicis, Madeline Everett, Corin Faife, Todd Feathers, Rebecka Flynn, Mike Gartner, Alec Gitelman, Aaron Gordon, Forest Gregg, Rohan Jinturkar, Emily Keller-O’Donnell, Julia Kieserman, Betsy Ladyzhets, Molly Longman, David Mamaril Horowitz, Evelyn Martin, Asako Mikami, Kate Miller, Kim Nguyen, Saul Pwanson, Rob Reid, Joerg Rings, Joseph Andrew Risi, Jake J. Smith, Molly Taylor, Victoria Tran, Urvashi Uberoy, Maddy Varner, and Iris Zhong.
 
-If you'd like to be involved, [read more here]({{< ref "/get-involved" >}}) and [get in touch]({{< ref "/contact" >}}).
+If you'd like to be involved, [read more here](/get-involved/) and [get in touch](/contact/).
 
 ### Legal assistance
 

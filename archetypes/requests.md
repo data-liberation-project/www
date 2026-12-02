@@ -1,14 +1,14 @@
 ---
 title: ""
 agency: ""
-date: {{ now.Format "2006-01-02T15:04:05-07:00" }}
+date: {{ now }}
 status: Submitted
 request_id: ""
-last_updated: {{ now.Format "2006-01-02" }}
+last_updated: {{ today }}
 summary: ""
 request_letter: ""
 updates:
-- date: {{ now.Format "2006-01-02T15:04:05-07:00" }}
+- date: {{ now }}
   title: Request Filed
   body: >-
     
