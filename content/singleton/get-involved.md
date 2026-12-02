@@ -5,7 +5,7 @@ summary: The Data Liberation Project welcomes collaborators, pro bono lawyers, f
 
 ## Use our data
 
-The Data Liberation Project liberates data for *you*. The best way you can support us is to [make use of that data]({{< ref "/datasets" >}}). You can also [see our pending records requests]({{< ref "/requests" >}}) and [subscribe to the MuckRock newsletter](https://www.muckrock.com/newsletters/) to be notified about newly released datasets and scheduled trainings.
+The Data Liberation Project liberates data for *you*. The best way you can support us is to [make use of that data](/datasets/). You can also [see our pending records requests](/requests/) and [subscribe to the MuckRock newsletter](https://www.muckrock.com/newsletters/) to be notified about newly released datasets and scheduled trainings.
 
 ## Volunteer
 
@@ -17,7 +17,7 @@ The [MuckRock newsletter](https://www.muckrock.com/newsletters/) is the best way
 
 ## Donate your legal expertise
 
-If you're a First Amendment–savvy lawyer who'd like to provide pro bono assistance with FOIA requests, appeals, and/or litigation, [absolutely get in touch]({{< ref "/contact" >}}).
+If you're a First Amendment–savvy lawyer who'd like to provide pro bono assistance with FOIA requests, appeals, and/or litigation, [absolutely get in touch](/contact/).
 
 ## Suggest data to liberate
 
@@ -25,4 +25,4 @@ The Data Liberation Project welcomes the broader community of journalists, gover
 
 ## Fund us
 
-The Data Liberation Project is seeking medium- and long-term philanthropic funding. This would allow us to devote more time, staff, and resources to liberating data for the public good. If you are a potential funder or represent one, [it'd be great to hear from you]({{< ref "/contact" >}}).
+The Data Liberation Project is seeking medium- and long-term philanthropic funding. This would allow us to devote more time, staff, and resources to liberating data for the public good. If you are a potential funder or represent one, [it'd be great to hear from you](/contact/).
